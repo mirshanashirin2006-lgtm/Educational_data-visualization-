@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack: Real-Time Performance Dashboard</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Real-Time Educational Performance Dashboard</h1>
+    </header>
+ <div class="grid-container">
+        <div class="chart-box">
+            <h3>Grade Distribution (Histogram)</h3>
+           <img src="https://i.ibb.co/5gbvjgT1/Screenshot-2025-12-10-110635.png" alt="Screenshot 2025 12 10 110635" border="0">
+        </div>
+        <div class="chart-box">
+            <h3>Monthly Progress (Line Plot)</h3>
+            <img src="https://i.ibb.co/LzG2gvRj/Screenshot-2025-12-10-110217.png" alt="Screenshot 2025 12 10 110217" border="0">
+        </div>
+        <div class="chart-box">
+            <h3>Study Hours vs Score (Scatter)</h3>
+           <img src="https://i.ibb.co/fdb3BQ9x/Screenshot-2025-12-10-110320.png" alt="Screenshot 2025 12 10 110320" border="0">
+        </div>
+
+        <div class="chart-box">
+            <h3>Subject Performance (Box Plot)</h3>
+            <img src="https://i.ibb.co/N63qwxhP/Screenshot-2025-12-10-110329.png" alt="Screenshot 2025 12 10 110329" border="0">
+        </div>
+        <div class="chart-box">
+            <h3>Attendance Status (Waffle)</h3>
+            <img src="https://i.ibb.co/qL8yLPXK/Screenshot-2025-12-10-110338.png" alt="Screenshot 2025 12 10 110338" border="0">
+        </div>
+        <div class="chart-box">
+            <h3>Student Feedback (Word Cloud)</h3>
+       <img src="https://i.ibb.co/yccYjBZJ/Screenshot-2025-12-10-120247.png" alt="Screenshot-2025-12-10-120247" border="0">
+        </div>
+
+        <div class="chart-box">
+            <h3>Skill Assessment (Radar)</h3>
+          <img src="https://i.ibb.co/QvGNRjFg/Screenshot-2025-12-10-111112.png" alt="Screenshot 2025 12 10 111112" border="0">  
+        </div>
+        <div class="chart-box map-container">
+            <h3>Campus Locations (Interactive Map)</h3>
+          <iframe src="https://i.ibb.co/wF9rNMMF/Screenshot-2025-12-10-122658.png" alt="Screenshot-2025-12-10-122658" border="0">" border="0"></iframe>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+<!-- Footer -->
+
+  <footer>
+
+    <p>&copy; 2025 Web Warrios| All rights reserved</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
